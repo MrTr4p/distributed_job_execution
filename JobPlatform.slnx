@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ApiGateway/ApiGateway.csproj" />
+    <Project Path="src/SchedulerService/SchedulerService.csproj" />
+    <Project Path="src/Shared/Shared.csproj" />
+    <Project Path="src/ShellWorker/ShellWorker.csproj" />
+  </Folder>
+</Solution>
